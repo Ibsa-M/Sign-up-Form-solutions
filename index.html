@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <!-- <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&display=swap" rel="stylesheet"> -->
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-container">
+        
+        <!-- Left Sidebar: Background Image & Logo -->
+        <section class="sidebar">
+            <div class="logo-container">
+                <!-- <img src="image/image_2026-06-12_07-51-20.jpg" alt="Odin Logo" class="logo-img"> -->
+                <h1 class="logo-text">SIGN UP FORM</h1>
+            </div>
+            <div class="credit">
+                Photo by <a href="c:\Users\hp\Downloads\38833FF26BA1D.UnigramPreview_g9c9v27vpyspw!App\image_2026-06-12_11-12-52.jpg">Photographer Name</a> on <a href="https://unsplash.com">Unsplash</a>
+            </div>
+        </section>
+
+        <!-- Right Content: Form Area -->
+
+        <main class="content-area">
+            <section class="header-text">
+                <p>This is not a real service! You know you need something like this in your life to help you realize your deepest dreams. Sign up <em>now</em> to get started.</p>
+                <p>You <strong>know</strong> you want to.</p>
+            </section>
+
+            <section class="form-container">
+                <h2>Let's do this!</h2>
+                <!-- We will build the actual form here in Step 3 -->
+                <form id="signup-form" action="#" method="get">
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label for="first_name">*FIRST NAME</label>
+                            <input type="text" id="first_name" name="first_name" required minlength="3" maxlength="100">
+                        </div>
+                        <div class="input-group">
+                            <label for="last_name">*LAST NAME</label>
+                            <input type="text" id="last_name" name="last_name" required minlength="3" maxlength="100">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label for="user_email">*EMAIL</label>
+                            <input type="email" id="user_email" name="user_email" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="phone_number">*PHONE NUMBER</label>
+                            <input type="tel" id="phone_number" name="phone_number country_code" pattern="^\+\d{1,3}\s?\d{4,14}$" title="Please enter a valid phone number with country code (e.g., +1234567890)">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label for="user_password">*PASSWORD</label>
+                            <input type="password" id="user_password" name="user_password" minlength="8" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="confirm_password">*CONFIRM PASSWORD</label>
+                            <input type="password" id="confirm_password" name="confirm_password" minlength="8" required>
+                        </div>
+                    </div>
+                </form>
+            </section>
+
+            <!-- Footer Action Section -->
+            <section class="footer-text">
+                <!-- Linked to the form id so it submits outside the form tag -->
+                <button type="submit" form="signup-form" class="submit-btn">SIGN UP</button>
+                <p class="login-prompt">Already have an account? <a href="#">Log in</a></p>
+            </section>
+            
+        </main>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,202 @@
+/* --- Base Resets --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: transparent;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #f9fafb;
+}
+
+.main-container {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+}
+
+/* --- Left Sidebar (Step 2 Assets) --- */
+.sidebar {
+    flex: 2; 
+    background-image: url('https://media.istockphoto.com/photos/woman-working-on-a-laptop-at-night-at-home-picture-id953806816?b=1&k=20&m=953806816&s=170667a&w=0&h=cIHPcb8H-8vIxj3mxRwrYY5pItfco2F4Z_v8hmuaVIg=');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 2rem;
+    width: 100%;
+    /* height: 100%; */
+}
+
+/* Semi-transparent logo background banner */
+.logo-overlay {
+    background-color: rgba(0, 0, 0, 0.5); /* Dark transparent banner */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: calc(100% + 4rem); /* Spans edge to edge of sidebar padding */
+    margin-left: -2rem;
+    margin-top: 20%;
+    padding: 1.5rem 0;
+}
+
+
+.logo-text {
+    font-family: 'Montserrat', sans-serif;
+    color: white;
+    font-size: 3rem;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    padding: 0.5rem;
+    margin: 0;
+
+
+}
+
+.credit {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.75rem;
+    text-align: center;
+    width: 100%;
+}
+
+.credit a {
+    color: white;
+    text-decoration: underline;
+}
+
+/* --- Right Side Content Area --- */
+.content-area {
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 6rem 0 4rem 0; /* Creates distinct breathing room top and bottom */
+    background-image: url('https://media.istockphoto.com/photos/close-up-of-hands-typing-on-laptop-keyboard-picture-id953806816?b=1&k=20&m=953806816&s=170667a&w=0&h=9s8n2l7mXo5j3qj6vH4Zt9eXoVh8sKz5n1u9cQpYg=') ;
+    background-size: cover;
+    background-position: center;
+    padding: 0.5px;
+
+
+}
+
+.header-text, .footer-text {
+    padding-left: 3.5rem;
+    padding-right: 15%;
+}
+
+.header-text p {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #111827;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+/* --- Form Architecture --- */
+.form-container {
+    /* background-color: white; */
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+    padding: 2rem 0 2rem 3.5rem;
+}
+
+.form-container h2 {
+    font-size: 1.5rem;
+    color: #1f2937;
+    margin-bottom: 1.5rem;
+    background-color: none;
+}
+
+#signup-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    max-width: 80%;
+}
+
+.form-row {
+    display: flex;
+    gap: 3rem;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.input-group label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #4b5563;
+    margin-bottom: 0.4rem;
+}
+
+.input-group input {
+    padding: 0.6rem;
+    border: 1px solid #E5E7EB; /* Default light border from instructions */
+    border-radius: 4px;
+    font-size: 1rem;
+    outline: none;
+    transition: all 0.15s ease-in-out;
+}
+
+/* --- Interactive Input States --- */
+
+/* Blue border and box shadow on selection */
+.input-group input:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.3);
+}
+
+/* Red border when a user backs out with bad text formats */
+.input-group input:user-invalid {
+    border-color: #ef4444;
+    background-color: #fef2f2;
+}
+
+/* --- Action Footer Layout --- */
+.submit-btn {
+    background-color: #596D48; /* Exact tone requested from background image */
+    color: white;
+    border: none;
+    padding: 0.8rem 2.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin-bottom: 1.5rem;
+    transition: background-color 0.2s;
+}
+
+.submit-btn:hover {
+    background-color: #465639;
+}
+
+.login-prompt {
+    font-size: 0.95rem;
+    color: #1f2937;
+    margin-bottom: 1.5rem;
+}
+
+.login-prompt a {
+    color: #596D48;
+    text-decoration: none;
+    font-weight: 700;
+}
+h1 {
+    font-size: 1.5rem;
+    color: rgb(62, 187, 46);
+    letter-spacing: 2px;
+    FONT-FAMILY: 'Montserrat', sans-serif;
+    padding: 0.5rem;
+
+}
